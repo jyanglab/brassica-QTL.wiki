@@ -9,6 +9,8 @@
 - C value for many of these, un-summarized 
 - Leaf image, and pixeled (phenotyped) leaf morphology data
 - Glucosinolate content (important second compound in Brassica)
+
+- GRIN database [phenotype](https://npgsweb.ars-grin.gov/gringlobal/AccessionObservation.aspx?id=1015395)
 		
 ## Coming: 
 weedy Brassica, worldwide collection ~200-300 samples, de-domestication, re-domestication. GBS data 
