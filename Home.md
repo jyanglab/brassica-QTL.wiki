@@ -1,0 +1,18 @@
+# Brassica:
+
+## Genotype
+- RNAseq + GBS data for Brassica rapa （白菜 n=10）, 
+- Brassica oleracea (西兰花，n=9), 
+- Brassica napus （油菜 n=19). (>100 crop accessions per species) 
+	
+## Phenotype data: 
+- C value for many of these, un-summarized 
+- Leaf image, and pixeled (phenotyped) leaf morphology data
+- Glucosinolate content (important second compound in Brassica)
+		
+## Coming: 
+weedy Brassica, worldwide collection ~200-300 samples, de-domestication, re-domestication. GBS data 
+
+## Other data: 
+Cheng et al 2013. Whole genome resequencing data on NCBI, low coverage. ~300 Brassica rapa + Brassica oleracea. 
+
