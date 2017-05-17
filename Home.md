@@ -18,3 +18,5 @@ weedy Brassica, worldwide collection ~200-300 samples, de-domestication, re-dome
 ## Other data: 
 Cheng et al 2013. Whole genome resequencing data on NCBI, low coverage. ~300 Brassica rapa + Brassica oleracea. 
 
+## Papers to read
+1. (Post-polyploidisation morphotype diversification associates with gene copy number variation)[https://www.nature.com/articles/srep41845]
